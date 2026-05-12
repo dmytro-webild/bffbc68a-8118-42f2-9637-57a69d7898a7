@@ -30,8 +30,8 @@ export default function PortfolioPage() {
                     description="Creative developer and designer bringing vision to reality through modern web solutions."
                     background={{ variant: "rotated-rays-animated-grid" }}
                     leftCarouselItems={[
-                        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif", imageAlt: "Project 1" },
-                        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image7.avif", imageAlt: "Project 2" },
+                        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif?_wi=1", imageAlt: "Project 1" },
+                        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image7.avif?_wi=1", imageAlt: "Project 2" },
                     ]}
                     rightCarouselItems={[
                         { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/luxury-travel-agency/testimonial/testimonial1.webp", imageAlt: "Project 3" },
@@ -49,8 +49,8 @@ export default function PortfolioPage() {
                         groups={[
                             {
                                 id: "web",                                groupTitle: "Web Development",                                members: [
-                                    { id: "p1", title: "SaaS Platform", subtitle: "Full-stack Development", detail: "Built a robust SaaS solution with real-time analytics.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif" },
-                                    { id: "p2", title: "E-commerce Portal", subtitle: "Frontend & UX", detail: "Custom e-commerce store with high conversion rates.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image7.avif" },
+                                    { id: "p1", title: "SaaS Platform", subtitle: "Full-stack Development", detail: "Built a robust SaaS solution with real-time analytics.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif?_wi=2" },
+                                    { id: "p2", title: "E-commerce Portal", subtitle: "Frontend & UX", detail: "Custom e-commerce store with high conversion rates.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image7.avif?_wi=2" },
                                 ]
                             }
                         ]}
@@ -69,7 +69,7 @@ export default function PortfolioPage() {
                 </div>
                 <FooterMedia
                     logoText="Djasa"
-                    imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif"
+                    imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/skincare/image5.avif?_wi=3"
                     columns={[
                         { title: "Navigation", items: [{ label: "Work", href: "#work" }, { label: "Services", href: "#services" }] },
                         { title: "Connect", items: [{ label: "Twitter", href: "#" }, { label: "GitHub", href: "#" }] },
