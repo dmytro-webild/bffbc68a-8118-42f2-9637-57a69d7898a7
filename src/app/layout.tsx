@@ -18,7 +18,7 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = { title: 'Webild SaaS | High-Performance Landing Page Templates', description: 'Accelerate your SaaS growth with Webild\'s high-conversion, responsive landing page templates. Built for performance, scalability, and modern design.' };
+export const metadata: Metadata = { title: 'Djasa | Portfolio', description: 'Creative developer and designer bringing vision to reality.' };
 
 export default function RootLayout({
   children,
